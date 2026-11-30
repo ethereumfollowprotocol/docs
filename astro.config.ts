@@ -173,14 +173,6 @@ export default defineConfig({
         {
           label: 'Dune Analytics',
           link: 'https://dune.com/throw_efp/efp'
-        },
-        {
-          label: 'Translation Bounty',
-          link: '/translationbounty'
-        },
-        {
-          label: 'Bug Bounty',
-          link: '/bugbounty'
         }
       ],
       head: [
